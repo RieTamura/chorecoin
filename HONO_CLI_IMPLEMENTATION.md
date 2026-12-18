@@ -237,7 +237,7 @@ Two GitHub Actions workflows have been added to automate testing:
 - Changes to `backend/**` files
 
 **Jobs:**
-1. **test** - Runs on Node 18.x and 20.x
+1. **test** - Runs on Node 22.x and 24.x
    - Install dependencies
    - Type checking
    - Unit tests
@@ -256,7 +256,7 @@ Two GitHub Actions workflows have been added to automate testing:
 - Changes to `web/**` files
 
 **Jobs:**
-1. **test** - Runs on Node 18.x and 20.x
+1. **test** - Runs on Node 22.x and 24.x
    - Install dependencies
    - Type checking
    - Unit tests

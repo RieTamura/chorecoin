@@ -74,7 +74,7 @@ npm install --save-dev @hono/cli
   - backend/** ファイル変更時
 
 ジョブ:
-  - test (Node 18.x, 20.x)
+  - test (Node 22.x, 24.x)
     ✓ 依存関係インストール
     ✓ 型チェック
     ✓ ユニットテスト
@@ -96,7 +96,7 @@ npm install --save-dev @hono/cli
   - web/** ファイル変更時
 
 ジョブ:
-  - test (Node 18.x, 20.x)
+  - test (Node 22.x, 24.x)
     ✓ 依存関係インストール
     ✓ 型チェック
     ✓ ユニットテスト

@@ -44,7 +44,7 @@ chorecoin/
 
 ### 前提条件
 
-- Node.js18以上
+- Node.js 22以上
 - npmまたはyarn
 - Cloudflareアカウント
 - Google Cloud Platformアカウント（OAuth設定用）
